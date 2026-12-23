@@ -1,0 +1,6 @@
+{
+  "name": "FreshVision AI",
+  "description": "AI-powered fruit and vegetable freshness detection system with visual explainability, inspection history, analytics, PDF/CSV reports, and a complete Python Flask EfficientNet-B0 project kit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
